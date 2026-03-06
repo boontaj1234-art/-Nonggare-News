@@ -1,0 +1,5 @@
+{
+  "name": "PR News Management System",
+  "description": "A modern PR news management system with Google Sheets and Drive integration.",
+  "requestFramePermissions": []
+}
